@@ -1,0 +1,3 @@
+const mongoose = require("mongoose");
+const schema = new mongoose.Schema({userId:String,action:String,timestamp:{type:Date,default:Date.now}});
+module.exports = mongoose.model("Activity", schema);
